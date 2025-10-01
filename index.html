@@ -1,160 +1,71 @@
-/* General */
-body {
-    margin: 0;
-    font-family: 'Roboto', sans-serif;
-    background: #f5f6fa;
-    color: #333;
-    transition: background 0.4s ease, color 0.4s ease;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Hub Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Learning Hub</h1>
+    </header>
 
-/* Header */
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: linear-gradient(135deg, #4facfe, #00f2fe);
-    color: white;
-    padding: 20px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-}
+    <section class="categories">
+        <div class="category-card">
+            <h2>Education</h2>
+            <div class="videos">
+                <div class="video">
+                    <a href="https://www.youtube.com/watch?v=abc123" target="_blank">
+                        <img src="https://img.youtube.com/vi/abc123/0.jpg" alt="">
+                        <p>JavaScript Basics</p>
+                    </a>
+                </div>
+                <div class="video">
+                    <a href="https://www.youtube.com/watch?v=def456" target="_blank">
+                        <img src="https://img.youtube.com/vi/def456/0.jpg" alt="">
+                        <p>Python for Beginners</p>
+                    </a>
+                </div>
+            </div>
+        </div>
 
-header h1 {
-    margin: 0;
-    font-size: 2rem;
-    font-weight: 700;
-}
+        <div class="category-card">
+            <h2>Dance</h2>
+            <div class="videos">
+                <div class="video">
+                    <a href="https://www.youtube.com/watch?v=xyz789" target="_blank">
+                        <img src="https://img.youtube.com/vi/xyz789/0.jpg" alt="">
+                        <p>Hip-Hop Moves</p>
+                    </a>
+                </div>
+                <div class="video">
+                    <a href="https://www.youtube.com/watch?v=ghi012" target="_blank">
+                        <img src="https://img.youtube.com/vi/ghi012/0.jpg" alt="">
+                        <p>Ballet Basics</p>
+                    </a>
+                </div>
+            </div>
+        </div>
 
-/* Toggle Button */
-#darkToggle {
-    background: white;
-    border: none;
-    padding: 8px 16px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 0.9rem;
-    font-weight: 600;
-    transition: background 0.3s ease, color 0.3s ease;
-}
-
-#darkToggle:hover {
-    background: #f0f0f0;
-}
-
-/* Categories Layout */
-.categories {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-    padding: 30px;
-}
-
-/* Category Card */
-.category-card {
-    background: white;
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.4s ease;
-}
-
-.category-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
-}
-
-.category-card h2 {
-    margin-top: 0;
-    font-size: 1.5rem;
-    border-bottom: 2px solid #4facfe;
-    padding-bottom: 10px;
-    font-weight: 600;
-}
-
-/* Videos Grid */
-.videos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 15px;
-    margin-top: 15px;
-}
-
-.video a {
-    text-decoration: none;
-    color: inherit;
-}
-
-.video img {
-    width: 100%;
-    border-radius: 8px;
-    transition: transform 0.3s ease;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-}
-
-.video img:hover {
-    transform: scale(1.05);
-}
-
-.video p {
-    margin: 8px 0 0;
-    font-size: 0.95rem;
-    font-weight: 500;
-    text-align: center;
-    color: #333;
-    transition: color 0.3s ease;
-}
-
-.video a:hover p {
-    color: #0077cc;
-}
-
-/* Dark Mode */
-body.dark {
-    background: #121212;
-    color: #f5f5f5;
-}
-
-body.dark header {
-    background: linear-gradient(135deg, #232526, #414345);
-    color: #fff;
-}
-
-body.dark .category-card {
-    background: #1e1e1e;
-    color: #ddd;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
-}
-
-body.dark .category-card h2 {
-    border-bottom: 2px solid #00f2fe;
-}
-
-body.dark .video p {
-    color: #ddd;
-}
-
-body.dark .video a:hover p {
-    color: #4facfe;
-}
-
-body.dark #darkToggle {
-    background: #333;
-    color: #f5f5f5;
-}
-
-body.dark #darkToggle:hover {
-    background: #444;
-}
-
-/* Responsive */
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 1.5rem;
-    }
-    .category-card {
-        padding: 15px;
-    }
-    .category-card h2 {
-        font-size: 1.2rem;
-    }
-}
-
+        <div class="category-card">
+            <h2>Technology</h2>
+            <div class="videos">
+                <div class="video">
+                    <a href="https://www.youtube.com/watch?v=lmn345" target="_blank">
+                        <img src="https://img.youtube.com/vi/lmn345/0.jpg" alt="">
+                        <p>AI Introduction</p>
+                    </a>
+                </div>
+                <div class="video">
+                    <a href="https://www.youtube.com/watch?v=pqr678" target="_blank">
+                        <img src="https://img.youtube.com/vi/pqr678/0.jpg" alt="">
+                        <p>Cloud Computing</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
